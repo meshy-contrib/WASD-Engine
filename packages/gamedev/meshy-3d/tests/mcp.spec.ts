@@ -14,7 +14,8 @@ async function setup() {
   const project = join(root, 'game')
   await mkdir(project)
   const fetch = vi.fn<typeof globalThis.fetch>(async (input) => {
-    if (String(input).startsWith('https://assets.meshy.ai/')) return new Response(new Uint8Array(GLB))
+    const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url
+    if (url.startsWith('https://assets.meshy.ai/')) return new Response(new Uint8Array(GLB))
     return Response.json({
       id: 'task-42', status: 'SUCCEEDED',
       output: { model_urls: { glb: 'https://assets.meshy.ai/task-42/model.glb' } },

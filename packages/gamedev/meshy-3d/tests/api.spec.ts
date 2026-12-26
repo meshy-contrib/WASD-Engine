@@ -24,7 +24,8 @@ describe('Meshy API v2', () => {
     expect(await api.downloadGlb(completed.glb, signal)).toEqual(GLB)
     await api.createImageTo3DTask('https://example.test/stone.png', signal)
     const requests = fetch.mock.calls.map(([url, init]) => ({
-      url: String(url), method: init?.method, headers: new Headers(init?.headers), body: init?.body,
+      url: typeof url === 'string' ? url : url instanceof URL ? url.href : url.url,
+      method: init?.method, headers: new Headers(init?.headers), body: init?.body,
     }))
     expect(requests.map(item => item.url)).toEqual([
       'https://example.test/openapi/v2/text-to-3d', 'https://example.test/openapi/v2/tasks/task-42',
