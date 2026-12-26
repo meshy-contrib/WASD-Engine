@@ -7,7 +7,7 @@ kind: "package-reference"
 
 [English](README.md) | 中文
 
-## 概要
+## 概述
 
 在 WASD Engine 的 Host 进程环境中设置 `MESHY_API_KEY`，然后重启 Host，即可在 Session 和本地游戏 MCP 服务器中使用 Meshy。未设置密钥或密钥为空白时，两个工具均不注册。每次生成消耗的是该密钥所属 Meshy 账户的额度，而不是 WASD Engine 账户的额度。
 
@@ -16,6 +16,7 @@ kind: "package-reference"
 - [使用此包](#use-this-package)
 - [模型体验](#model-experience)
 - [已知限制与后续工作](#known-limitations-and-deferred-work)
+- [开发备注](#dev-note)
 
 <a id="use-this-package"></a>
 
@@ -46,9 +47,19 @@ kind: "package-reference"
 
 插件激活期间，工具 schema 保持不变。重启 Host 后如果激活状态改变，提供的工具也会改变。
 
-<a id="known-limitations-and-deferred-work"></a>
-
 ## 已知限制与后续工作
+
+<a id="known-limitations-and-deferred-work"></a>
 
 - **仅生成网格** — 工具不生成纹理贴图。
 - **本地取消** — 停止调用或等待超时不会取消已创建的 Meshy 任务；Meshy 仍可能扣除额度。
+
+<a id="dev-note"></a>
+### 开发备注
+
+<details>
+<summary>供维护者参考的背景信息 — 点击展开</summary>
+
+两个生成端点都返回相同的任务字段。v2 任务端点报告进度并提供已签名的 GLB URL；下载请求不携带 API 密钥。
+
+</details>

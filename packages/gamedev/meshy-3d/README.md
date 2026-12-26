@@ -16,6 +16,7 @@ Set `MESHY_API_KEY` in the WASD Engine Host process environment and restart the 
 - [Use this package](#use-this-package)
 - [Model Experience](#model-experience)
 - [Known Limitations and Deferred Work](#known-limitations-and-deferred-work)
+- [Dev Note](#dev-note)
 
 <a id="use-this-package"></a>
 
@@ -46,9 +47,19 @@ Two tool schemas are available when the plugin activates. Results add the genera
 
 The tool schemas are stable while the plugin remains active. Restarting the Host with a different activation state changes the offered tools.
 
-<a id="known-limitations-and-deferred-work"></a>
-
 ## Known Limitations and Deferred Work
+
+<a id="known-limitations-and-deferred-work"></a>
 
 - **Mesh only** — the tools do not generate texture maps.
 - **Local cancellation** — stopping a call or reaching its timeout does not cancel a Meshy task that was already created; Meshy may still charge for it.
+
+<a id="dev-note"></a>
+### Dev Note
+
+<details>
+<summary>Working context for maintainers — click to expand</summary>
+
+Both generation endpoints return the same task fields. The v2 task endpoint reports progress and supplies the signed GLB URL; the download request does not carry the API key.
+
+</details>
