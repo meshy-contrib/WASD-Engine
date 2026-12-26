@@ -108,6 +108,9 @@
         apiOrigin: !!js >-
           ctx.get('launchEnvironment')?.getFrom('WASDENGINE_ORIGIN', ['process', 'user-env'])?.value || 'https://api.wasdengine.com'
         dataRoot: !!js dshHomePath('image-generation')
+    - id: meshy-3d
+      name: '@deepseek-ai/dsh-meshy-3d'
+      disabled: !!js "!process.env.MESHY_API_KEY?.trim()"
     - id: polyhaven
       name: '@deepseek-ai/dsh-polyhaven'
     - id: ui-game-tools

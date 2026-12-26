@@ -45,6 +45,7 @@ kind: "package-group"
 | [`image-generation/`](image-generation/README.zh.md) | 图像生成工具：用 Google 的 Nano Banana 3 制作游戏美术、界面元素、概念图和贴图，一次调用制作整套图像，可使用最多 14 张用于编辑或参照的图像，按要求使用透明背景并输出精确的像素尺寸，以 PNG、JPEG 或 WebP 保存到游戏项目中，并附一张带编号的整套总览图；图像由 WASD Engine API 制作，费用计入已登录账号的套餐 |
 | [`new-game-guidance/`](new-game-guidance/README.zh.md) | 新游戏指引：当顶层 Session 中用户的第一条提示进入一个步骤、而项目文件夹只含隐藏条目和系统文件时，配置的指引会作为一条单独记录的消息紧随其后，WASD Engine 插件的浏览器部分不会在 Chat 中显示它 |
 | [`polyhaven/`](polyhaven/README.zh.md) | Poly Haven 工具：搜索 Poly Haven 中 CC0 的 HDRI、纹理和 3D 模型资源库，显示素材的文件与预览图，并把一种格式和分辨率下载到游戏项目中，每个文件的摘要都经过校验 |
+| [`meshy-3d/`](meshy-3d/README.zh.md) | 可选的 Meshy 工具：使用 Meshy API 密钥从文本或单张图片生成 GLB 模型，并保存到游戏项目中 |
 | [`project-history/`](project-history/README.zh.md) | 游戏项目的版本历史与账户备份：在项目之外的 Git 存储中于每次智能体回合前后及回合之间保存版本，在“历史”标签页中恢复与撤销，并通过已登录账户备份与同步，使游戏能在另一台电脑上继续 |
 | [`ambientcg/`](ambientcg/README.zh.md) | ambientCG 工具：按关键词搜索 ambientCG 中 CC0 的 PBR 材质、贴花、图集和 HDRI 资源库，显示素材的大小与预览图，并把一种分辨率的纹理贴图从校验过的压缩包中解出，下载到游戏项目中 |
 | [`todo-continuation/`](todo-continuation/README.zh.md) | 待办续行：当模型以一条回复结束轮次，而它在该轮次写下的待办列表仍有待处理或进行中的项时，一条列出这些项的提醒会让轮次继续；每个不同的列表最多提醒一次，每个轮次的提醒数不超过配置的上限 |

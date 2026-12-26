@@ -32,6 +32,8 @@ import { godotMcpProvider } from '@deepseek-ai/dsh-godot/src/mcp.ts'
 import * as GraphicsReview from '@deepseek-ai/dsh-graphics-review'
 import { graphicsReviewMcpProvider } from '@deepseek-ai/dsh-graphics-review/src/mcp.ts'
 import { imageMcpProvider } from '@deepseek-ai/dsh-image-generation/src/mcp.ts'
+import { MeshyApi } from '@deepseek-ai/dsh-meshy-3d/src/api.ts'
+import { meshyMcpProvider } from '@deepseek-ai/dsh-meshy-3d/src/mcp.ts'
 import { PROFILE_TEMPLATES } from '@deepseek-ai/dsh-official-bundles'
 import { polyHavenMcpProvider } from '@deepseek-ai/dsh-polyhaven/src/mcp.ts'
 import * as Unreal from '@deepseek-ai/dsh-unreal'
@@ -154,6 +156,10 @@ async function shippedProviders(): Promise<ReadonlyMap<string, GameMcpProvider>>
       generationTimeoutMs: elevenLabs.generationTimeoutMs, musicTimeoutMs: elevenLabs.musicTimeoutMs,
     } as never)],
     ['@deepseek-ai/dsh-image-generation', imageMcpProvider(host)],
+    ['@deepseek-ai/dsh-meshy-3d', meshyMcpProvider({
+      api: new MeshyApi({ apiKey: 'fixture-key' }),
+      pollTimeoutMs: 1000, toolTimeoutMs: 2000, project: () => Promise.reject(new Error('no project in this spec')),
+    })],
     ['@deepseek-ai/dsh-polyhaven', polyHavenMcpProvider(host)],
     ['@deepseek-ai/dsh-ambientcg', ambientCgMcpProvider(host)],
     ['@deepseek-ai/dsh-game-audio', audioMcpProvider(host)],

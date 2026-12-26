@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/gamedev/meshy-3d/README.md
+/:
+  en: 1a7e7ef4058c1b92
+  zh: 43b77747942a619c
+/deepseek-ai-dsh-meshy-3d:
+  en: 7039b31bc9b1344b
+  zh: 37db4614b07b9247
+/deepseek-ai-dsh-meshy-3d/summary:
+  en: 10c20ce94146a7e0
+  zh: 837e0c694bb0d1a9
+/deepseek-ai-dsh-meshy-3d/table-of-contents:
+  en: af856ba79fe31b8e
+  zh: 15b7d1a5d1856de2
+/deepseek-ai-dsh-meshy-3d/use-this-package:
+  en: c5d41caf94c1f23a
+  zh: 3ecb7249f98a488b
+/deepseek-ai-dsh-meshy-3d/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-meshy-3d/model-experience/request-context-and-condition:
+  en: cd8530c72534ee6b
+  zh: 16dbf6046e7e51fd
+/deepseek-ai-dsh-meshy-3d/model-experience/request-context-and-condition/what-the-model-sees:
+  en: 69e8a907c98dc854
+  zh: 2ed49871dcb95c21
+/deepseek-ai-dsh-meshy-3d/model-experience/request-context-and-condition/token-effect:
+  en: 7698a7b2df23573c
+  zh: 5dd13bd5fac10462
+/deepseek-ai-dsh-meshy-3d/model-experience/request-context-and-condition/kv-cache-effect:
+  en: 653d75112f916bb0
+  zh: 158fbf578bc9bc2d
+/deepseek-ai-dsh-meshy-3d/known-limitations-and-deferred-work:
+  en: e9a85feccc2f72c5
+  zh: 418dc423734d3e1c

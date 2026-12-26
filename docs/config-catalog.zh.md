@@ -4600,6 +4600,25 @@ export interface McpManagedServerEntry {
 ```
 <!-- END GENERATED config-catalog:@deepseek-ai/dsh-mcp-manager -->
 
+<!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-meshy-3d -->
+<a id="deepseek-aidsh-meshy-3d"></a>
+
+## `@deepseek-ai/dsh-meshy-3d`
+
+- `inject`: `tools` · `workingDirectory`
+- `source`: [`packages/gamedev/meshy-3d/src/index.ts`](../packages/gamedev/meshy-3d/src/index.ts)
+
+```ts config-catalog
+/** Meshy time limits. */
+export interface Config {
+  /** Longest time to wait for one Meshy HTTP request and its response body. */
+  requestTimeoutMs: number
+  /** Longest time to wait for task completion. */
+  pollTimeoutMs: number
+}
+```
+<!-- END GENERATED config-catalog:@deepseek-ai/dsh-meshy-3d -->
+
 <!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-message-feedback -->
 <a id="deepseek-aidsh-message-feedback"></a>
 
